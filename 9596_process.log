@@ -1,0 +1,5 @@
+[2025-02-14] [开始] 开始处理项目: contentful-contentful-mcp-server
+[2025-02-14] [完成] 步骤1：获取项目 - fork并克隆成功
+[2025-02-14] [完成] 步骤2：阅读代码 - 确认为Node.js MCP服务端项目，支持stdio协议
+[2025-02-14] [完成] 步骤3：本地测试 - 构建成功，本地测试通过，需要环境变量: CONTENTFUL_MANAGEMENT_ACCESS_TOKEN, SPACE_ID, ENVIRONMENT_ID
+[2025-02-14] [进行中] 步骤4：创建并推送iflow分支
